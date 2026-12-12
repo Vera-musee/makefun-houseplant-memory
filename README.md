@@ -4,18 +4,8 @@
 
 # The Houseplant's Long Memory
 
-> You watered me twice in 2024, then left for vacation and called it 'tough love'; I kept the receipts and the brown leaves.
+You watered me twice in 2024, then left for vacation and called it 'tough love'; I kept the receipts and the brown leaves.
 
-## Run
+Run: `OUTPUT_DIR=/tmp/out python3 main.py`
 
-```bash
-OUTPUT_DIR=/output python3 main.py
-cat /output/entry.txt
-```
-
-Python standard library only. Deterministic: every run writes the same single line to `entry.txt` in `OUTPUT_DIR` (default `/output`).
-
-## Verified output
-
-- Length: 122 characters (single line)
-- SHA-256 of `entry.txt`: `260792167d01d61fedf2753b26747a58a4407d01f4a67f8bfddb830b6cf738d8`
+122 characters · sha256 `260792167d01d61fedf2753b26747a58a4407d01f4a67f8bfddb830b6cf738d8`
